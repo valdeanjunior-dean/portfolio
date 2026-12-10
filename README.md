@@ -1,17 +1,60 @@
-<section align="center">
-<h1>  J Life in pixel </h1>
-  <a href="https://juniorsilva-jk.github.io/portfolio/">
-    <img src="/images/CapaGitHub.png" alt="J Life in Pixel"><https://juniorsilva-jk.github.io/portfolio/>
+<p align="center">
+  <a href="https://valdeanjunior-dean.github.io/portfolio/">
+    <img src="images/banner.png" width="100%" alt="Dean's Life in Pixels — pixel-art career trail">
   </a>
-</section>
+</p>
 
-## Introdução
-<p> J Life in Pixel é um projeto feito para apresentar meu portifólio em forma de jogo, suas principais linguagens são Js, Html e Css. Atualmente ele econtra-se em andamento, estou trabalhando a cada dia para inserir mais conteúdos, criar novas funcionalidades e melhorar seu desempenho </p>
+<p align="center"><b>My résumé as a pixel-art career trail — scroll and walk through 7+ years of software engineering.</b></p>
 
-## Como Surgiu? 
+<p align="center">
+  <a href="https://valdeanjunior-dean.github.io/portfolio/"><img src="https://img.shields.io/badge/live-site-E8A33D?style=flat-square" alt="Live site"></a>
+  <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <a href="https://valdeanjunior-dean.github.io/portfolio/en/"><img src="https://img.shields.io/badge/lang-EN%20%2F%20PT-2c4a2a?style=flat-square" alt="EN/PT"></a>
+</p>
 
-<p align="justify"> Vocês também já tiveram umas ideias meio aleatórias e levaram a sério? Um dia enquanto estava estudando decidi que depois de muito tempo faria meu portifólio, porém todas a ideias de páginas que eu tive não me agradaram, gostaria de fazer algo não tão comum e depois de um tempo cheguei à conclusão que faria um jogo, nada de extrema complexidade, mas que eu pudesse olhar e dizer "isso aqui sou eu", escolhi JS como linguagem do game pois era o que eu estava estudando, o que eu posso dizer é que definitivamente não foi tão simples quanto achei que seria, não existe muito conteúdo disponível sobre o assunto, e o que tem, em sua maioria está em inglês e não é tão conveniente assim construir um jogo do 0 sendo que existem diversas plataformas para facilitar sua vida, sem contar as várias e várias horas gastas com design, bom resumindo depois de muito tempo no Stack Overflow, Illustrator, Youtube, GitHub, ChatGpt e DeepWeb, igreja, terreiro e tudo mais o que veio pela frente, finalmente pude publicar minha primeira versão do game, tenho muito orgulho deste projeto e espero que ele nunca pare de crescer. </p>
+## What is this
 
-## Ultimas Atualizações
+A scroll-driven trail across a night field: as you scroll, my character walks past one landmark per
+career stop — **MCTI → HEX360 → VeraBet → Ana Gaming**. The whole thing is bilingual
+([EN](https://valdeanjunior-dean.github.io/portfolio/en/) / [PT](https://valdeanjunior-dean.github.io/portfolio/pt/)),
+and each language has its own downloadable résumé PDF. There are also a few easter eggs hidden along
+the way. Go find them. 🕹️
 
-<p align="justify"> Atualmente estou reconstruindo este projeto utilizando react, futuramente implementarei um back-end utilizando node.js para desenvolvimento de novas funcionalidades do projeto. </p>
+## Tech
+
+- **Astro + TypeScript**, static output, no client framework.
+- **Tile-grid trail** on a night field: straight runs and 90° corners built from pixel-art tiles.
+- **Scroll → polyline mapping**: scroll progress is mapped to a distance along the trail path, so the
+  character walks the route instead of the page just sliding by.
+- **Tests**: Vitest (unit) + Playwright (end-to-end), plus lint, format and type checks.
+- **CI/CD**: private source repo → `pnpm check` + build in GitHub Actions → `dist/` pushed to this
+  repo's [`gh-pages`](https://github.com/valdeanjunior-dean/portfolio/tree/gh-pages) branch via a deploy key.
+- **Art pipeline**: landmarks are AI-generated in one consistent visual style, then cleaned up into
+  real pixel art: downscaled to native size, palette-checked and pixel-snapped.
+
+## Why the source is private
+
+The trail is built on two great commercial tilesets whose licenses don't allow redistributing the
+assets, even modified. So the source lives in a private repo, and only the built site is published
+here. Huge thanks to their authors:
+
+- [Modern Exteriors](https://limezu.itch.io/modernexteriors) by **LimeZu**
+- [Cozy Town](https://shubibubi.itch.io/cozy-town) by **shubibubi**
+
+## History
+
+| Version | Year | What |
+| --- | --- | --- |
+| v1 | 2023 | *J Life in Pixel*: a small vanilla-JS game. Kept at tag [`legacy-v1`](https://github.com/valdeanjunior-dean/portfolio/tree/legacy-v1) (it's also what `main` still holds). |
+| v2 | 2026 | This site: the career trail, rebuilt from scratch in Astro + TypeScript. |
+
+## Coming next
+
+- 🎮 **Game mode** at `/play`: walk the map freely, built with Phaser 3 and maps authored in Tiled.
+
+## Contact
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/valdean-junior)
+- 🌙 [Live site](https://valdeanjunior-dean.github.io/portfolio/)
