@@ -34,7 +34,13 @@ the way. Go find them. 🕹️
 - **Art pipeline**: landmarks are AI-generated in one consistent visual style, then cleaned up into
   real pixel art: downscaled to native size, palette-checked and pixel-snapped.
 
-## Why the source is private
+## Licensing
+
+**The source code is private. This repo hosts only the built site** (on the
+[`gh-pages`](https://github.com/valdeanjunior-dean/portfolio/tree/gh-pages) branch) and this page.
+
+- ▶️ Live site: <https://valdeanjunior-dean.github.io/portfolio/>
+- 🕰️ Old v1 site: tag [`legacy-v1`](https://github.com/valdeanjunior-dean/portfolio/tree/legacy-v1)
 
 The trail is built on two great commercial tilesets whose licenses don't allow redistributing the
 assets, even modified. So the source lives in a private repo, and only the built site is published
@@ -47,7 +53,7 @@ here. Huge thanks to their authors:
 
 | Version | Year | What |
 | --- | --- | --- |
-| v1 | 2023 | *J Life in Pixel*: a small vanilla-JS game. Kept at tag [`legacy-v1`](https://github.com/valdeanjunior-dean/portfolio/tree/legacy-v1) (it's also what `main` still holds). |
+| v1 | 2023 | *J Life in Pixel*: a small vanilla-JS game. Kept at tag [`legacy-v1`](https://github.com/valdeanjunior-dean/portfolio/tree/legacy-v1). |
 | v2 | 2026 | This site: the career trail, rebuilt from scratch in Astro + TypeScript. |
 
 ## Coming next
