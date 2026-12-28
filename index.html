@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Dean's Life in Pixels · Valdean Júnior</title><script>(function(){const base = "/portfolio/";
+
+      let saved = null;
+      try {
+        saved = localStorage.getItem('lang');
+      } catch {
+        /* storage unavailable */
+      }
+      const langs = navigator.languages?.length ? navigator.languages : [navigator.language];
+      let locale = 'en';
+      if (saved === 'en' || saved === 'pt') {
+        locale = saved;
+      } else {
+        for (const tag of langs) {
+          const b = String(tag).toLowerCase().split('-')[0];
+          if (b === 'pt' || b === 'en') {
+            locale = b;
+            break;
+          }
+        }
+      }
+      location.replace(`${base}${locale}/`);
+    })();</script><noscript><meta http-equiv="refresh" content="0; url=/portfolio/en/"></noscript></head><body style="background:#111A14;color:#E8ECE6;font-family:sans-serif"><p><a href="/portfolio/en/" style="color:#E8A33D">English</a> · <a href="/portfolio/pt/" style="color:#E8A33D">Português</a></p></body></html>
